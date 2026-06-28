@@ -100,5 +100,3 @@ This dashboard helps answer important business questions such as:
 
 Data Analyst | Business Intelligence | Machine Learning Enthusiast
 
-GitHub:
-https://github.com/Tagrmo
